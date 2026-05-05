@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fassou Lamah — Développeur Web</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">FL<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-tag reveal-up">Étudiant L2 MIAGE · Labé, Guinée</p>
+        <h1 class="hero-name reveal-up">Fassou<br /><span>Lamah</span></h1>
+        <p class="hero-subtitle reveal-up">
+          <span id="typed-text"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc reveal-up">
+          Passionné par le développement web, je construis des expériences digitales propres et modernes. Chaque ligne de code est une opportunité d'apprendre et de créer.
+        </p>
+        <div class="hero-actions reveal-up">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fa-regular fa-paper-plane"></i> Me contacter
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual reveal-right">
+        <div class="photo-frame">
+          <div class="photo-glow"></div>
+          <!--
+            ╔══════════════════════════════════════╗
+            ║  REMPLACE TON IMAGE ICI              ║
+            ║  Place ta photo dans le dossier      ║
+            ║  "images/" et nomme-la "photo.jpg"   ║
+            ╚══════════════════════════════════════╝
+          -->
+          <img src="image/photo.jpg" alt="Fassou Lamah" class="profile-photo" id="profilePhoto" />
+          <div class="photo-placeholder" id="photoPlaceholder">
+            <i class="fa-solid fa-user"></i>
+            <span>Ta photo ici</span>
+          </div>
+          <div class="frame-corner tl"></div>
+          <div class="frame-corner tr"></div>
+          <div class="frame-corner bl"></div>
+          <div class="frame-corner br"></div>
+        </div>
+        <div class="hero-badge badge-1">
+          <i class="fa-solid fa-code"></i>
+          <span>Web Dev</span>
+        </div>
+        <div class="hero-badge badge-2">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>L2 MIAGE</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint">
+      <span>Découvrir</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">01 — À propos</span>
+        <h2>Qui suis-je ?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>
+            Je m'appelle <strong>Fassou Lamah</strong>, étudiant en deuxième année de <strong>Licence MIAGE</strong> (Méthodes Informatiques Appliquées à la Gestion des Entreprises) basé à <strong>Labé, en Guinée</strong>.
+          </p>
+          <p>
+            Passionné par le web depuis mes premiers cours, j'ai choisi de faire du développement frontend mon terrain d'expression. Je maîtrise les fondamentaux du web — <strong>HTML, CSS et JavaScript</strong> — et je m'améliore chaque jour avec rigueur et curiosité.
+          </p>
+          <p>
+            Mon objectif : concevoir des interfaces web accessibles, esthétiques et fonctionnelles. Je crois que la beauté du code réside dans sa clarté autant que dans son résultat visuel.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">L2</span>
+              <span class="stat-label">Niveau MIAGE</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Motivation</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card reveal-right">
+          <div class="info-list">
+            <div class="info-item">
+              <i class="fa-solid fa-user-graduate"></i>
+              <div>
+                <span class="info-label">Formation</span>
+                <span class="info-value">L2 MIAGE</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="info-label">Localisation</span>
+                <span class="info-value">Labé, Guinée</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <span class="info-label">Langues</span>
+                <span class="info-value">Français, Guerzé et Malinké</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <span class="info-label">Disponibilité</span>
+                <span class="info-value">Ouvert aux opportunités</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">02 — Compétences</span>
+        <h2>Mon arsenal technique</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal-up" style="--delay: 0s">
+          <div class="skill-icon html-icon">
+            <i class="fa-brands fa-html5"></i>
+          </div>
+          <h3>HTML5</h3>
+          <p>Structure sémantique, accessibilité web, formulaires, balises modernes HTML5.</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="75%"></div>
+          </div>
+          <span class="skill-level">Intermédiaire</span>
+        </div>
+        <div class="skill-card reveal-up" style="--delay: 0.1s">
+          <div class="skill-icon css-icon">
+            <i class="fa-brands fa-css3-alt"></i>
+          </div>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, animations, responsive design, variables CSS, effets visuels.</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="70%"></div>
+          </div>
+          <span class="skill-level">Intermédiaire</span>
+        </div>
+        <div class="skill-card reveal-up" style="--delay: 0.2s">
+          <div class="skill-icon js-icon">
+            <i class="fa-brands fa-js"></i>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Manipulation du DOM, événements, logique dynamique, interactions utilisateur.</p>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="60%"></div>
+          </div>
+          <span class="skill-level">En progression</span>
+        </div>
+      </div>
+      <div class="skills-extra reveal-up">
+        <span><i class="fa-solid fa-terminal"></i> Git & GitHub</span>
+        <span><i class="fa-solid fa-mobile-screen"></i> Responsive Design</span>
+        <span><i class="fa-solid fa-pen-ruler"></i> UI/UX basics</span>
+        <span><i class="fa-solid fa-globe"></i> Web Standards</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">03 — Projets</span>
+        <h2>Mes réalisations</h2>
+      </div>
+      <div class="projects-coming reveal-up">
+        <div class="coming-visual">
+          <div class="coming-rings">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+          </div>
+          <div class="coming-icon">
+            <i class="fa-solid fa-rocket"></i>
+          </div>
+        </div>
+        <h3>Mes projets arrivent bientôt</h3>
+        <p>Je suis actuellement en train de construire mes premiers projets web. Des créations concrètes seront publiées ici très prochainement.</p>
+        <div class="coming-tags">
+          <span>Site vitrine</span>
+          <span>Landing page</span>
+          <span>Interface interactive</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">04 — Contact</span>
+        <h2>Travaillons ensemble</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-intro">Tu as un projet, une idée ou simplement envie d'échanger ? Je suis disponible et toujours partant pour discuter.</p>
+          <div class="contact-links">
+            <a href="mailto:fassoulamah@email.com" class="contact-link">
+              <div class="contact-link-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <span class="cl-label">Email</span>
+                <span class="cl-value">fassoulamah@email.com</span>
+              </div>
+              <i class="fa-solid fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="https://wa.me/224XXXXXXXXX" target="_blank" class="contact-link">
+              <div class="contact-link-icon whatsapp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <span class="cl-label">WhatsApp</span>
+                <span class="cl-value">+224 520 56 44 15</span>
+              </div>
+              <i class="fa-solid fa-arrow-right cl-arrow"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" placeholder="Ton nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse email</label>
+              <input type="email" id="email" placeholder="ton@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Décris ton projet ou ta demande…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-regular fa-paper-plane"></i> Envoyer le message
+            </button>
+            <div id="formSuccess" class="form-success" style="display:none;">
+              <i class="fa-solid fa-circle-check"></i> Message envoyé ! Je te répondrai bientôt.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">FL<span class="dot">.</span></span>
+      <p>Conçu & développé par <strong>Fassou Lamah</strong> · 2026</p>
+      <p class="footer-sub">Étudiant L2 MIAGE · Labé, Guinée</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
